@@ -1,0 +1,274 @@
+{
+  "companyName": "Velor, Lda.",
+  "sector": "Distribuição de Perfumeria e Cosmética Profissional",
+  "headquarters": "Castelo de Paiva, Portugal ",
+  "teamName": "Equipa de Gestão Estratégica",
+  "anoBase": 2025,
+  "anoMeta": 2026,
+  "metaCresc": 0.15,
+  "mesInicio": 7,
+  "isManualHistory": false,
+  "historyMonthlyBase": [
+    144000,
+    151500,
+    170500,
+    165000,
+    181500,
+    214068,
+    198420,
+    165310,
+    189740,
+    212550,
+    241180,
+    263352
+  ],
+  "historyMonthlyMeta": [
+    150955,
+    158817,
+    178735,
+    172970,
+    190266,
+    224408
+  ],
+  "nPag": 14,
+  "tsuEp": 0.2375,
+  "segAt": 0.015,
+  "subAlimDia": 8.5,
+  "diasUteisAno": 248,
+  "departments": [
+    {
+      "id": "ADM",
+      "name": "Administração e Direção Geral",
+      "headcount": 5,
+      "avgBaseSalary": 3000
+    },
+    {
+      "id": "FV",
+      "name": "Força de Vendas no Terreno",
+      "headcount": 7,
+      "avgBaseSalary": 1000,
+      "isSalesForce": true
+    },
+    {
+      "id": "INT",
+      "name": "Vendas Internas e Apoio ao Cliente",
+      "headcount": 3,
+      "avgBaseSalary": 1100
+    },
+    {
+      "id": "MKT",
+      "name": "Marketing e Comunicação",
+      "headcount": 2,
+      "avgBaseSalary": 1125
+    },
+    {
+      "id": "LOG",
+      "name": "Logística",
+      "headcount": 2,
+      "avgBaseSalary": 1300
+    },
+    {
+      "id": "FIN",
+      "name": "Financeiro e Contabilidade",
+      "headcount": 2,
+      "avgBaseSalary": 1450
+    },
+    {
+      "id": "CMP",
+      "name": "Compras e Gestão de Stock",
+      "headcount": 2,
+      "avgBaseSalary": 1200
+    },
+    {
+      "id": "DEP_4895",
+      "name": "Armazém e Entregas",
+      "headcount": 5,
+      "avgBaseSalary": 1100
+    },
+    {
+      "id": "DEP_1460",
+      "name": "Estagiários",
+      "headcount": 3,
+      "avgBaseSalary": 100
+    }
+  ],
+  "currentSalesReps": [
+    {
+      "id": "C01",
+      "name": "Tiago Correia",
+      "territory": "Esmoriz, Aveiro",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 36500,
+      "activeMonthsBaseYear": 12
+    },
+    {
+      "id": "C02",
+      "name": "Pedro Soares",
+      "territory": "Guimarães, Braga ",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 34000,
+      "activeMonthsBaseYear": 12
+    },
+    {
+      "id": "C03",
+      "name": "João Rato",
+      "territory": "Amarante, Porto",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 28000,
+      "activeMonthsBaseYear": 9
+    },
+    {
+      "id": "C04",
+      "name": "Tomás Reis ",
+      "territory": "Santa Maria da Feira, Aveiro",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 35500,
+      "activeMonthsBaseYear": 12
+    },
+    {
+      "id": "C05",
+      "name": "Miguel Moreira",
+      "territory": "São Pedro da Cova, Porto",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 32000,
+      "activeMonthsBaseYear": 12
+    },
+    {
+      "id": "C06",
+      "name": "Gustavo Mello ",
+      "territory": "Floripa, Brasil",
+      "baseSalary": 1000,
+      "commissionRate": 0.035,
+      "carAllowance": 450,
+      "monthlyRevenue": 22400,
+      "activeMonthsBaseYear": 10
+    },
+    {
+      "id": "C07",
+      "name": "Rubén Silva",
+      "territory": "Cordoaria, Porto",
+      "baseSalary": 1000,
+      "commissionRate": 0.045,
+      "carAllowance": 500,
+      "monthlyRevenue": 40000,
+      "activeMonthsBaseYear": 12
+    }
+  ],
+  "fvSalBaseNew": 950,
+  "fvViaturaNew": 450,
+  "fvAjudasNew": 50,
+  "fvComunicNew": 25,
+  "fvComissaoNew": 0.04,
+  "fvCustoEntrada": 5800,
+  "fvCanibalizacao": 0.05,
+  "fvProdRefType": "C06",
+  "fvProdRefManual": 22400,
+  "fvRampa": [
+    0.1,
+    0.25,
+    0.4,
+    0.55,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    1,
+    1
+  ],
+  "enableSeasonality": true,
+  "categories": [
+    {
+      "id": "PRF",
+      "name": "Perfumaria",
+      "grossMargin": 0.48100000000000004,
+      "annualShareBaseYear": 0.655
+    },
+    {
+      "id": "ROS",
+      "name": "Cuidados de Rosto / Cremes",
+      "grossMargin": 0.435,
+      "annualShareBaseYear": 0.115
+    },
+    {
+      "id": "CAB",
+      "name": "Capilares e Cabeleireiro",
+      "grossMargin": 0.425,
+      "annualShareBaseYear": 0.08199999999999999
+    },
+    {
+      "id": "CBN",
+      "name": "Cabine e Estética Profissional",
+      "grossMargin": 0.45,
+      "annualShareBaseYear": 0.08
+    },
+    {
+      "id": "SOL",
+      "name": "Solares e Outros",
+      "grossMargin": 0.465,
+      "annualShareBaseYear": 0.07
+    }
+  ],
+  "channels": [
+    {
+      "id": "META",
+      "name": "Anúncios Meta (Instagram & Facebook Pro)",
+      "cpl": 22,
+      "convRate": 0.045,
+      "avgBudget": 2500,
+      "lagMonths": 1
+    },
+    {
+      "id": "GGL",
+      "name": "Google Ads (Pesquisa & PMax B2B)",
+      "cpl": 35,
+      "convRate": 0.06,
+      "avgBudget": 3000,
+      "lagMonths": 1
+    },
+    {
+      "id": "FEIRA",
+      "name": "Feiras Profissionais (Expocosmética, etc.)",
+      "cpl": 85,
+      "convRate": 0.15,
+      "avgBudget": 8000,
+      "lagMonths": 2
+    },
+    {
+      "id": "EMAIL",
+      "name": "E-mail Marketing & Campanhas Diretas",
+      "cpl": 8,
+      "convRate": 0.025,
+      "avgBudget": 1200,
+      "lagMonths": 1
+    }
+  ],
+  "mktRendDecr": 0.15,
+  "mktCompraNovo": 1100,
+  "mktRetencao6m": 0.65,
+  "regularMarketingAnnual": 18000,
+  "prmElast": 2.4,
+  "prmAntecip": 0.18,
+  "prmCustoFixo": 1500,
+  "prmDescMax": 0.4,
+  "rendasMensal": 5000,
+  "energiaMensal": 1100,
+  "comunicacoesMensal": 750,
+  "segurosMensal": 850,
+  "outrosFseMensal": 1400,
+  "viaturaDistribuicaoMensal": 800,
+  "transpPct": 0.025,
+  "pmrDays": 45,
+  "p1Sensitivity": 1,
+  "mktSensitivity": 1,
+  "prmSensitivity": 1
+}

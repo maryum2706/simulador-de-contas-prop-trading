@@ -1,0 +1,57 @@
+{
+  "firm_name": "Apex Trader Funding",
+  "account_size": 50000.0,
+  "challenge_fee": 19.70,
+  "activation_fee": 125.0,
+  "eval": {
+    "profit_target": 3000.0,
+    "drawdown_buffer": 2500.0,
+    "trailing_mode": "intraday_peak",
+    "daily_loss_limit": null,
+    "consistency_rule": null,
+    "min_trading_days": 7,
+    "custom_rules": {
+      "max_contracts": 10,
+      "mandatory_close_time": "16:59 ET",
+      "trading_day_hours": "18:00 ET - 16:59 ET",
+      "half_day_counts_as_trading_day": false,
+      "eval_trail_lock_at_target_rithmic": true,
+      "eval_trail_lock_tradovate": false
+    }
+  },
+  "funded": {
+    "drawdown_buffer": 2500.0,
+    "trailing_mode": "intraday_peak",
+    "trail_lock_at": 50100.0,
+    "payout_threshold": 2600.0,
+    "min_payout": 500.0,
+    "max_payout": 2000.0,
+    "consistency_rule": 0.30,
+    "mae_rule": 0.30,
+    "daily_loss_limit": null,
+    "min_trading_days": 8,
+    "profit_split": 1.0,
+    "max_cycles": 5,
+    "custom_rules": {
+      "max_contracts": 10,
+      "contract_scaling_initial_contracts": 5,
+      "contract_scaling_threshold_balance": 52600.0,
+      "min_profitable_days_for_payout": 5,
+      "min_profit_qualifying_day": 50.0,
+      "safety_net_active_cycles": 3,
+      "consistency_rule_active_cycles": 5,
+      "capped_payout_cycles": 5,
+      "mae_expansion_profit_multiple": 2.0,
+      "mae_expanded_ratio": 0.50,
+      "max_risk_reward_ratio": 5.0,
+      "hedging_allowed": false,
+      "simultaneous_opposite_orders_allowed": false,
+      "mandatory_stop_loss": true,
+      "threshold_as_stop_loss_allowed": false,
+      "hft_allowed": false,
+      "mandatory_close_time": "16:59 ET",
+      "first_payout_split_cap": 25000.0,
+      "post_cap_profit_split": 0.90
+    }
+  }
+}

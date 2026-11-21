@@ -1,0 +1,22 @@
+{
+  "firm_name": "Lucid Trading",
+  "account_size": 25000.0,
+  "challenge_fee": 70.0,
+  "activation_fee": 0.0,
+  "eval": {
+    "profit_target": 1500.0,
+    "drawdown_buffer": 1500.0,
+    "trailing_mode": "eod",
+    "daily_loss_limit": 500.0
+  },
+  "funded": {
+    "drawdown_buffer": 1500.0,
+    "trailing_mode": "eod",
+    "trail_lock_at": 25100.0,
+    "payout_threshold": 1600.0,
+    "min_payout": 500.0,
+    "max_payout": 1500.0,
+    "max_cycles": 4,
+    "profit_split": 0.90
+  }
+}

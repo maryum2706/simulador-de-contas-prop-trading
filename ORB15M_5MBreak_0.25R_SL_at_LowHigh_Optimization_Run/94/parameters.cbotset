@@ -1,0 +1,16 @@
+{
+  "Chart": {
+    "Symbol": "US TECH 100",
+    "Period": "m5"
+  },
+  "Parameters": {
+    "NyOpenHour": "9",
+    "NyOpenMinute": "30",
+    "NyCloseHour": "15",
+    "MaxDailyTrades": "1",
+    "MaxRiskDollars": "100",
+    "RiskRewardRatio": "1.25",
+    "EnableFilters": "True",
+    "MaxRangePoints": "300"
+  }
+}
